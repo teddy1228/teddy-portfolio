@@ -1,3 +1,3 @@
 export const Hero = () => {
-    return <section>asdasdas</section>;
+    return <section></section>;
 };
