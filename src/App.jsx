@@ -1,4 +1,4 @@
-import { Hero } from "@/sections/Hero";
+import { Home } from "@/sections/Home";
 import { About } from "@/sections/About";
 import { Experience } from "@/sections/Experience";
 import { Projects } from "@/sections/Projects";
@@ -14,7 +14,7 @@ function App() {
     <div className="min-h-screen overflow-x-hidden">
       <Navbar />
       <main>
-        <Hero />
+        <Home />
         <About />
         <Experience />
         <Projects />
