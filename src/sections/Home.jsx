@@ -34,19 +34,13 @@ export const Home = () => {
             {/* Headline + Intro */}
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
-                Crafting <span className="text-primary">digital</span>
+                I Do Code & <span className="text-primary">Chill 🍿</span>
                 <br />
-                experiences with
-                <br />
-                <span className="font-serif italic font-normal text-white">
-                  precision.
-                </span>
               </h1>
 
               <p className="text-lg text-muted-foreground max-w-lg">
-                Hi, I'm Pedro Machado – a software engineer specializing in
-                React, Next.js, and TypeScript. I build scalable, performant web
-                applications that users love.
+                Hi, I'm Teddy Huang – Passionate Web Developer and IT Support professional,
+                focused on building user-friendly web solutions while providing reliable technical support.
               </p>
             </div>
 
