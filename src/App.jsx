@@ -1,10 +1,9 @@
 import { Home } from "@/sections/Home";
 import { About } from "@/sections/About";
-import { Experience } from "@/sections/Experience";
 import { Projects } from "@/sections/Projects";
-import { Testimonials } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
 import { Navbar } from "@/layout/Navbar";
+import { Hobbies } from "@/sections/Hobbies";
 
 
 
@@ -16,9 +15,8 @@ function App() {
       <main>
         <Home />
         <About />
-        <Experience />
         <Projects />
-        <Testimonials />
+        <Hobbies />
         <Contact />
       </main>
     </div>
