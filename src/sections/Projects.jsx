@@ -36,7 +36,7 @@ const projects = [
 
 export const Projects = () => {
   return (
-    <section id="projects" className="py-32 relative overflow-hidden">
+    <section id="projects" className="py-20 relative overflow-hidden">
       {/* Section Header */}
       <div className="text-center mx-auto max-w-3xl mb-16">
         <span className="text-sm font-medium tracking-wider uppercase">

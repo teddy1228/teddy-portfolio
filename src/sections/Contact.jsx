@@ -33,7 +33,7 @@ const contactInfo = [
 
 
 export const Contact = () => {
-    return <section id="contact" className="py-32 relative overflow-hidden">
+    return <section id="contact" className="py-20 relative overflow-hidden">
         <div className="container mx-auto px-6 relative z-10">
             {/* Section Header */}
             <div className="text-center mx-auto max-w-3xl mb-16">
