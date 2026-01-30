@@ -1,4 +1,4 @@
-import { Code2, Rocket, Users, Lightbulb } from "lucide-react";
+import { Code2, Headset, Users, Lightbulb } from "lucide-react";
 
 
 const highlights = [
@@ -8,12 +8,13 @@ const highlights = [
     description:
       "Writing maintainable, scalable code that stands the test of time.",
   },
-  {
-    icon: Rocket,
-    title: "Performance",
-    description:
-      "Optimizing for speed and delivering lightning-fast user experiences.",
-  },
+{
+  icon: Headset, 
+  title: "Technical Support",
+  description:
+    "Providing reliable end-user support, troubleshooting issues, and resolving technical problems efficiently.",
+},
+
   {
     icon: Users,
     title: "Collaboration",
@@ -44,29 +45,25 @@ export const About = () => {
         </div>
 
         <h2 className="text-4xl md:text-5xl font-bold leading-tight">
-            asdasdasdasdasdas
+            Hi, I’m Teddy 👋
         </h2>
         <div className="space-y-5">
             <p>
-  I'm a passionate software engineer with over 5 years of
-  experience crafting digital products that make a difference.
-  My journey started with a curiosity for how things work on the web,
-  and it has evolved into a deep expertise in modern frontend
-  technologies.
+I’m a recent Master of Information Technology graduate from the University of Waikato,
 </p>
 
 <p>
-  I specialize in React, Next.js, and TypeScript, building
-  everything from sleek landing pages to complex enterprise
-  applications. My approach combines technical excellence with a
-  keen eye for design and user experience.
+  I have hands-on experience in web development using React, JavaScript, HTML, and CSS,
+alongside practical IT support skills including Windows and macOS troubleshooting,
+Microsoft 365 user support, basic networking, and cloud platform fundamentals.
 </p>
 
 <div className="glass rounded-2xl p-6 glow-border">
   <p className="text-lg font-medium italic text-foreground">
-    "My mission is to create digital experiences that are not just
-    functional, but truly delightful – products that users love to
-    use and developers love to maintain."
+    "I bring a calm, can-do attitude to my work and enjoy learning through hands-on problem
+solving. I’m now looking to grow my IT career in a supportive team environment where I
+can continue learning, contribute to meaningful projects, and deliver reliable user
+support and technical solutions."
   </p>
 </div>
 

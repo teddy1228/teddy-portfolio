@@ -1,14 +1,33 @@
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/Button";
+import maori from "../assets/maori.png";
+import SurveyPro from "../assets/surveypro.png";
+
+
 
 
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Te Reo Maori Board GamePrototype Dev't Extension",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization.",
-    image: "/",
-    tag: ["React, D3.js, Node.js"],
+      "A Mobile Board Game supporting Māori language learning.",
+    image: maori,
+    tag: ["Figma", "Agile", "Brainstorming", "Prototyping"],
+    link: "#",
+    github: "#",
+  },
+
+
+{
+    title: "Survey Pro",
+    description:
+      "A full stack online survey platform for creating questionnaires, managing templates, sharing surveys (link or QR code), and exporting results for analysis (Excel and charts).",
+    image: SurveyPro, 
+    tag: [
+      "Vue.js",
+      "Spring Boot",
+      "MySQL",
+    ],
     link: "#",
     github: "#",
   },
@@ -33,18 +52,18 @@ export const Projects = () => {
       </div>
 
       {/* Projects Grid */}
-      <div className="grid md:grid-cols-2 gap-8">
+      <div className="max-w-5xl mx-auto grid grid-cols-1 gap-12">
         {projects.map((project, idx) => (
           <div
             key={idx}
             className="group glass rounded-2xl overflow-hidden"
           >
             {/* Image */}
-            <div className="relative overflow-hidden aspect-video">
+            <div className="relative overflow-hidden aspect-video bg-black/10">
               <img
                 src={project.image}
                 alt={project.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain"
               />
             </div>
 
@@ -54,7 +73,7 @@ export const Projects = () => {
                 <h3 className="text-xl font-semibold">
                   {project.title}
                 </h3>
-                <ArrowUpRight className="w-5 h-5 text-muted-foreground" />
+                
               </div>
 
               <p className="text-sm text-muted-foreground">
@@ -73,12 +92,20 @@ export const Projects = () => {
         ))}
 
         {/* {View All CTA} */}
-        <div className="text-center mt-12">
-            <Button >      
-              View All Projects
-              <ArrowUpRight className="w-5 h-5" />
-            </Button>
-        </div>
+     <div className="text-center mt-12">
+  <a
+    href="https://github.com/teddy1228"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-block"
+  >
+    <Button>
+      View All Projects
+      <ArrowUpRight className="w-5 h-5" />
+    </Button>
+  </a>
+</div>
+
       </div>
     </section>
   );

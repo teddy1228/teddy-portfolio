@@ -1,4 +1,6 @@
-import { Mail, MapPin } from "lucide-react";
+
+
+import { Mail, MapPin, Github, Linkedin } from "lucide-react";
 
 const contactInfo = [
   {
@@ -7,14 +9,26 @@ const contactInfo = [
     value: "teddyhuangnz@gmail.com",
     href: "mailto:teddyhuangnz@gmail.com",
   },
-  
   {
     icon: MapPin,
     label: "Location",
     value: "Hamilton, New Zealand",
     href: "#",
   },
+  {
+    icon: Github,
+    label: "GitHub",
+    value: "github.com/teddy1228",
+    href: "https://github.com/teddy1228",
+  },
+  {
+    icon: Linkedin,
+    label: "LinkedIn",
+    value: "linkedin.com/in/teddy-huang",
+    href: "https://www.linkedin.com/in/teddy-huang",
+  },
 ];
+
 
 
 

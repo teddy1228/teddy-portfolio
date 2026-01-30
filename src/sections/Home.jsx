@@ -39,20 +39,21 @@ export const Home = () => {
               </h1>
 
               <p className="text-lg text-muted-foreground max-w-lg">
-                Hi, I'm Teddy Huang – Passionate Web Developer and IT Support professional,
-                focused on building user-friendly web solutions while providing reliable technical support.
+                Hi, l'm Teddy Huang - Passionate Web Developer and IT Support professional, focused on building user-friendly web solutions while providing reliable technical support.
               </p>
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-wrap gap-4">
-              <Button size="lg">Contact Me</Button>
+       <div className="flex flex-wrap gap-4">
+  <a href="#contact">
+    <Button size="lg">Contact Me</Button>
+  </a>
 
-              <Button size="lg" variant="outline">
-                Download CV
-                <Download size={18} />
-              </Button>
-            </div>
+  <Button size="lg" variant="outline">
+    Download CV
+    <Download size={18} />
+  </Button>
+</div>
 
             {/* Social Links */}
             <div className="flex items-center gap-4">
@@ -135,9 +136,6 @@ export const Home = () => {
     ))}
   </div>
 </div>
-
-
-
       </div>
     </section>
   );

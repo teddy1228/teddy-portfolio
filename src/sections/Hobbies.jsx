@@ -2,6 +2,7 @@ import { Coffee } from "lucide-react";
 import { Mountain } from "lucide-react";
 import { Waves } from "lucide-react";
 import { Plane } from "lucide-react";
+import JourneyMap from "../assets/journeymap.svg";
 
 const hobbies = [
   {
@@ -35,9 +36,6 @@ export const Hobbies = () => {
                 <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6">
                     What I Love to Do
                 </h2>
-                <p className="text-muted-foreground">
-                    Beyond coding, I have a variety of hobbies that keep me inspired and energized.
-                </p>
             </div>
 
           {/* Hobbies Grid */}
@@ -53,7 +51,18 @@ export const Hobbies = () => {
                 <h3 className="text-lg font-semibold">{hobby.title}</h3>
               </div>
             ))}
+           
           </div>
+        {/* Travel Map */}
+<div className="mt-20 flex justify-center">
+  <div className="rounded-2xl p-6 max-w-4xl w-full">
+    <img
+      src={JourneyMap}
+      alt="Travel from China to New Zealand"
+      className="w-full h-auto object-contain rounded-xl"
+    />
+  </div>
+</div>
         </div>
         </section>
 }
